@@ -1,0 +1,37 @@
+{
+  "day": "2026-11-29",
+  "entries": [
+    {
+      "runId": "qualite-2026-11-29T14-19-15-726Z-9f57e6fe",
+      "atelier": "qualite",
+      "model": "haiku",
+      "usd": 0.000871955,
+      "status": "failed",
+      "at": "2026-11-29T14:19:15.726Z"
+    },
+    {
+      "runId": "cerveau-2026-11-29T14-19-22-145Z-3992fe7c",
+      "atelier": "cerveau",
+      "model": "sonnet",
+      "usd": 0.0390485,
+      "status": "ok",
+      "at": "2026-11-29T14:19:22.145Z"
+    },
+    {
+      "runId": "cerveau-2026-11-29T14-19-36-016Z-c15cb976",
+      "atelier": "cerveau",
+      "model": "haiku",
+      "usd": 0.00351246,
+      "status": "ok",
+      "at": "2026-11-29T14:19:36.016Z"
+    },
+    {
+      "runId": "cerveau-2026-11-29T14-19-57-933Z-f5944f03",
+      "atelier": "cerveau",
+      "model": "haiku",
+      "usd": 0.012984314999999998,
+      "status": "failed",
+      "at": "2026-11-29T14:19:57.933Z"
+    }
+  ]
+}

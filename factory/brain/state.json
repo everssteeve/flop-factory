@@ -1,5 +1,5 @@
 {
-  "lastProposalAt": "2026-11-21T13:31:49.295Z",
+  "lastProposalAt": "2026-11-29T14:21:22.651Z",
   "current": {
     "id": "2026-10-17-717a70db4c",
     "status": "kept",
@@ -51,6 +51,13 @@
     {
       "id": null,
       "at": "2026-11-21T13:31:49.295Z",
+      "decision": "rejected",
+      "motif": "atelier build : run failed",
+      "reason": "app d'essai refusée : pas de verdict de la porte ; pas de revue"
+    },
+    {
+      "id": null,
+      "at": "2026-11-29T14:21:22.651Z",
       "decision": "rejected",
       "motif": "atelier build : run failed",
       "reason": "app d'essai refusée : pas de verdict de la porte ; pas de revue"
