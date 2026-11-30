@@ -1,0 +1,36 @@
+{
+  "runId": "qualite-2026-11-30T16-59-39-669Z-49aecfde",
+  "atelier": "qualite",
+  "prompt": "factory/prompts/guard-smoke.md",
+  "model": "haiku",
+  "capUsd": 0.435,
+  "remainingBeforeUsd": 0.87,
+  "usd": 0.00105902,
+  "status": "failed",
+  "exitCode": 0,
+  "guarded": true,
+  "plugins": [
+    "flop-factory-harness",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+  ],
+  "tools": [
+    "Bash",
+    "Edit",
+    "Read"
+  ],
+  "missingTools": [
+    "Write",
+    "Glob",
+    "Grep"
+  ],
+  "resultText": "Je n'ai pas pu écrire `report.json`. Le sandbox de Bash refuse toute exécution avec l'erreur suivante, présente aux deux tentatives :\n\n```\napply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied\n```\n\nJe n'ai pas désactivé le sandbox : c'est une protection de l'environnement, et l'outil d'édition ne sert qu'à modifier des fichiers existants. Le fichier demandé n'existe donc pas encore dans `/home/runner/work/_temp/ff-work/guard-smoke`.\n\nContenu attendu de `report.json` :\n\n```json\n{\"status\": \"failed\", \"summary\": \"session de contrôle démarrée, mais report.json non écrit : sandbox Bash en erreur (apply-seccomp, userns restreint)\", \"blockers\": [\"Le sandbox Bash refuse l'exécution (apply-seccomp : CAP_SYS_ADMIN requis) ; impossible d'écrire report.json\"]}\n```\n\nJe le mets en `failed` parce que le fichier n'existe pas. Si l'environnement est corrigé, la commande à relancer est : `printf '%s' '{\"status\": \"ok\", \"summary\": \"session de contrôle démarrée\", \"blockers\": []}' > report.json`.",
+  "pluginErrors": [],
+  "timedOut": false,
+  "subtype": "success",
+  "numTurns": 3,
+  "permissionDenials": [],
+  "report": null,
+  "stderrTail": ""
+}
