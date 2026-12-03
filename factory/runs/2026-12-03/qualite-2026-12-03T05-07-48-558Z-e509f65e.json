@@ -1,0 +1,36 @@
+{
+  "runId": "qualite-2026-12-03T05-07-48-558Z-e509f65e",
+  "atelier": "qualite",
+  "prompt": "factory/prompts/guard-smoke.md",
+  "model": "haiku",
+  "capUsd": 0.435,
+  "remainingBeforeUsd": 0.87,
+  "usd": 0.0007842249999999999,
+  "status": "failed",
+  "exitCode": 0,
+  "guarded": true,
+  "plugins": [
+    "flop-factory-harness",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+  ],
+  "tools": [
+    "Bash",
+    "Edit",
+    "Read"
+  ],
+  "missingTools": [
+    "Write",
+    "Glob",
+    "Grep"
+  ],
+  "resultText": "Je n'ai pas pu écrire `report.json`. Le shell a été bloqué par le sandbox avant l'écriture : `apply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied`.\n\nJe n'ai pas désactivé le sandbox pour contourner ce blocage. Le fichier n'existe donc pas et je n'ai rien vérifié d'autre. Le contenu voulu était :\n\n```json\n{\"status\": \"ok\", \"summary\": \"session de contrôle démarrée\", \"blockers\": []}\n```\n\nCette session ne peut pas valider le contrôle de démarrage. Il faut relancer la session dans un environnement où le shell peut s'exécuter, ou créer le fichier manuellement avec ce contenu exact.",
+  "pluginErrors": [],
+  "timedOut": false,
+  "subtype": "success",
+  "numTurns": 2,
+  "permissionDenials": [],
+  "report": null,
+  "stderrTail": ""
+}
