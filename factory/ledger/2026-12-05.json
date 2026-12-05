@@ -1,0 +1,37 @@
+{
+  "day": "2026-12-05",
+  "entries": [
+    {
+      "runId": "qualite-2026-12-05T14-26-19-040Z-f576b392",
+      "atelier": "qualite",
+      "model": "haiku",
+      "usd": 0.00093693,
+      "status": "ok",
+      "at": "2026-12-05T14:26:19.040Z"
+    },
+    {
+      "runId": "decouverte-2026-12-05T14-26-26-126Z-432e28d0",
+      "atelier": "decouverte",
+      "model": "haiku",
+      "usd": 0.09133667000000002,
+      "status": "ok",
+      "at": "2026-12-05T14:26:26.126Z"
+    },
+    {
+      "runId": "build-2026-12-05T14-27-05-608Z-2b1f602b",
+      "atelier": "build",
+      "model": "haiku",
+      "usd": 0.00523908,
+      "status": "ok",
+      "at": "2026-12-05T14:27:05.608Z"
+    },
+    {
+      "runId": "build-2026-12-05T14-27-37-924Z-97c1e207",
+      "atelier": "build",
+      "model": "haiku",
+      "usd": 0.014427179999999998,
+      "status": "failed",
+      "at": "2026-12-05T14:27:37.924Z"
+    }
+  ]
+}

@@ -59,6 +59,16 @@
       "slug": "calcul-parpaings-mur",
       "idea": "Estimer le nombre de parpaings ou de briques pour un mur : on saisit la longueur et la hauteur, les dimensions du bloc, l'épaisseur du joint et les ouvertures à retrancher, puis l'app donne le nombre de blocs avec une marge de casse en pourcentage réglable, arrondi à l'unité supérieure. Pour les bricoleurs qui montent un petit mur de clôture ou de séparation.",
       "evidence": "Plusieurs calculateurs en ligne et guides de construction donnent la même formule : surface nette du mur divisée par la surface du bloc joint compris, avec une marge de casse."
+    },
+    {
+      "slug": "convertisseur-stere-bois",
+      "idea": "Convertir des stères, des mètres cubes apparents et des mètres cubes réels de bois de chauffage selon la longueur des bûches, pour vérifier une livraison ou comparer deux offres de bois.",
+      "evidence": "L'ONF publie un convertisseur gratuit stère/m³, et plusieurs sites rappellent de vérifier l'unité annoncée à la livraison, car le stère et le mètre cube apparent ne désignent pas le même volume."
+    },
+    {
+      "slug": "volume-piscine-hors-sol",
+      "idea": "Calculer le volume d'eau d'une piscine ronde, ovale ou rectangulaire en m³ et en litres à partir de la hauteur d'eau réelle, pour prévoir le remplissage et la quantité d'eau à traiter.",
+      "evidence": "Les guides de piscine expliquent que la hauteur d'eau réelle est souvent inférieure à la hauteur de la paroi, et que la formule change selon la forme du bassin (ronde, ovale, rectangulaire)."
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "runId": "build-2026-12-05T14-27-05-608Z-2b1f602b",
+  "atelier": "build",
+  "prompt": "dist/prompts/spec-calcul-parpaings-mur.md",
+  "model": "haiku",
+  "capUsd": 1.305,
+  "remainingBeforeUsd": 2.61,
+  "usd": 0.00523908,
+  "status": "ok",
+  "exitCode": 0,
+  "guarded": true,
+  "plugins": [
+    "flop-factory-harness",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+  ],
+  "tools": [
+    "Bash",
+    "Edit",
+    "Read"
+  ],
+  "missingTools": [
+    "Write",
+    "Glob",
+    "Grep"
+  ],
+  "resultText": "J'ai écrit `spec.json` et `report.json` dans le dossier `spec/`. Le premier contient la spécification de l'app, le second un statut `ok` sans bloquant.\n\n**Ce que j'ai spécifié**\n- **Nom :** « Calcul parpaings mur ». Le calcul est le suivant : surface nette du mur (longueur × hauteur, moins les ouvertures), divisée par la surface d'un bloc joint compris, puis multipliée par (1 + marge), arrondie à l'unité supérieure.\n- **Fonctions :** calcul du nombre de blocs ; marge de casse réglable de 0 à 30 % (5 % par défaut) ; affichage du résultat et de la surface nette, ou d'un message d'erreur ; mémorisation des dernières saisies dans `localStorage`.\n- **Critères d'acceptation (6) :** exemples chiffrés vérifiables par code. Un mur de 4 m × 1 m donne 40 blocs avec 5 % de marge, 38 avec 0 %, et 32 avec deux ouvertures (surface nette 3,25 m²). Les cas invalides (ouvertures qui couvrent tout le mur, longueur vide ou nulle, marge hors plage) affichent une erreur et aucun résultat.\n- **Hors périmètre :** mortier, béton, fondations, linteaux, conseil structurel, devis, comptes, export, et autres matériaux que les blocs rectangulaires.\n\nLes critères ne portent ni sur la mise en page, ni sur la console, ni sur les requêtes externes, car l'usine les contrôle elle-même.\n\n**Points à noter**\n- Le sujet n'est pas dans la liste des sujets interdits, j'ai donc rédigé la spec normalement.\n- Le calcul par surface est une approximation : il ne tient pas compte de l'appareillage rang par rang, ce que dit explicitement le hors périmètre.\n- Le shell `Bash` ne fonctionnait pas (erreur de sandbox seccomp). J'ai donc écrit les fichiers avec l'outil d'édition, puis relu `spec.json`. Je n'ai pas pu valider `report.json` par `JSON.parse`, mais sa syntaxe est simple. Je n'ai pas contourné le sandbox.\n- Aucun autre fichier n'a été créé.",
+  "pluginErrors": [],
+  "timedOut": false,
+  "subtype": "success",
+  "numTurns": 6,
+  "permissionDenials": [],
+  "report": {
+    "status": "ok",
+    "summary": "Spécification écrite pour calcul-parpaings-mur : calcul du nombre de blocs (longueur, hauteur, dimensions du bloc, joint, ouvertures, marge de casse réglable 0-30 %, arrondi supérieur), 6 critères d'acceptation comportementaux, périmètre hors scope explicite. Idée hors sujets interdits.",
+    "blockers": []
+  },
+  "stderrTail": ""
+}
