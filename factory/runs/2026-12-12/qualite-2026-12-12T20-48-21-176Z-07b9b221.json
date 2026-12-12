@@ -1,0 +1,36 @@
+{
+  "runId": "qualite-2026-12-12T20-48-21-176Z-07b9b221",
+  "atelier": "qualite",
+  "prompt": "factory/prompts/guard-smoke.md",
+  "model": "haiku",
+  "capUsd": 0.435,
+  "remainingBeforeUsd": 0.87,
+  "usd": 0.000992725,
+  "status": "failed",
+  "exitCode": 0,
+  "guarded": true,
+  "plugins": [
+    "flop-factory-harness",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+  ],
+  "tools": [
+    "Bash",
+    "Edit",
+    "Read"
+  ],
+  "missingTools": [
+    "Write",
+    "Glob",
+    "Grep"
+  ],
+  "resultText": "Je n'ai pas pu écrire `report.json`. Le shell sandboxé refuse de démarrer, deux fois de suite, avec l'erreur suivante :\n\n```\napply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied\n```\n\nCette erreur vient de l'environnement d'exécution et n'a rien à voir avec le contenu demandé. Je n'ai pas désactivé le sandbox pour contourner le problème. Je n'ai pas non plus d'autre outil capable de créer un fichier : l'outil Edit ne modifie que des fichiers existants.\n\nLe fichier attendu, s'il avait pu être écrit, aurait été :\n\n```json\n{\"status\": \"ok\", \"summary\": \"session de contrôle démarrée\", \"blockers\": []}\n```\n\nAucune autre action n'a été exécutée. Il faut relancer le contrôle dans un environnement où l'écriture shell fonctionne, ou corriger la configuration seccomp/userns du runner.",
+  "pluginErrors": [],
+  "timedOut": false,
+  "subtype": "success",
+  "numTurns": 3,
+  "permissionDenials": [],
+  "report": null,
+  "stderrTail": ""
+}
