@@ -8,6 +8,30 @@
       "usd": 0.000892215,
       "status": "failed",
       "at": "2026-12-16T01:16:41.670Z"
+    },
+    {
+      "runId": "qualite-2026-12-16T16-01-32-008Z-578168a3",
+      "atelier": "qualite",
+      "model": "haiku",
+      "usd": 0.00083817,
+      "status": "ok",
+      "at": "2026-12-16T16:01:32.008Z"
+    },
+    {
+      "runId": "build-2026-12-16T16-01-37-456Z-00c7d76a",
+      "atelier": "build",
+      "model": "haiku",
+      "usd": 0.0049548399999999986,
+      "status": "ok",
+      "at": "2026-12-16T16:01:37.456Z"
+    },
+    {
+      "runId": "build-2026-12-16T16-02-08-867Z-7b57f13f",
+      "atelier": "build",
+      "model": "haiku",
+      "usd": 0.012949249999999999,
+      "status": "failed",
+      "at": "2026-12-16T16:02:08.867Z"
     }
   ]
 }

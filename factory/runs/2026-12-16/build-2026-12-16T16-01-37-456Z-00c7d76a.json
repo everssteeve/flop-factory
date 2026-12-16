@@ -1,0 +1,40 @@
+{
+  "runId": "build-2026-12-16T16-01-37-456Z-00c7d76a",
+  "atelier": "build",
+  "prompt": "dist/prompts/spec-calcul-parpaings-mur.md",
+  "model": "haiku",
+  "capUsd": 1.305,
+  "remainingBeforeUsd": 2.61,
+  "usd": 0.0049548399999999986,
+  "status": "ok",
+  "exitCode": 0,
+  "guarded": true,
+  "plugins": [
+    "flop-factory-harness",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+  ],
+  "tools": [
+    "Bash",
+    "Edit",
+    "Read"
+  ],
+  "missingTools": [
+    "Write",
+    "Glob",
+    "Grep"
+  ],
+  "resultText": "La spécification est écrite dans `spec.json` et le rapport dans `report.json`, tous deux dans le dossier `spec/`. Je n'ai pas pu valider le JSON avec un parseur : le shell était indisponible (erreur seccomp au démarrage du sandbox), donc j'ai créé les fichiers avec l'outil d'édition. Je n'ai pas contourné le sandbox.\n\n**Contenu de la spec**\n\n- **Nom** : « Calcul parpaings mur ». Le sujet n'est dans aucune catégorie interdite.\n- **Calcul** : surface nette du mur (longueur × hauteur, moins les ouvertures) divisée par la surface occupée par un bloc avec joint, soit (longueur du bloc + joint) × (hauteur du bloc + joint). Le résultat est majoré de la marge de casse, puis arrondi à l'unité supérieure. Les unités sont les mètres pour le mur, les centimètres pour le bloc et les millimètres pour le joint.\n- **Critères d'acceptation** (5, chiffrés) :\n  - AC-1 : mur de 4 × 1 m, bloc 50 × 20 cm, joint 10 mm, marge 0 % → 38 blocs.\n  - AC-2 : même mur avec une ouverture de 1 × 0,5 m → surface nette 3,5 m², 33 blocs.\n  - AC-3 : même mur sans ouverture, marge 10 % → 42 blocs.\n  - AC-4 : longueur vide ou nulle → aucun résultat, message « Saisissez une longueur supérieure à 0 ».\n  - AC-5 : ouvertures plus grandes que le mur → aucun résultat, message « Les ouvertures dépassent la surface du mur ».\n- **Hors périmètre** : mortier, fondations, conformité, épaisseur du mur dans le comptage, murs courbes, compte utilisateur, envoi de données.\n\n**Rapport** : `status` à `ok`, `blockers` vide.",
+  "pluginErrors": [],
+  "timedOut": false,
+  "subtype": "success",
+  "numTurns": 5,
+  "permissionDenials": [],
+  "report": {
+    "status": "ok",
+    "summary": "Spécification de l'app statique calcul-parpaings-mur écrite dans spec.json : calcul du nombre de parpaings d'un mur (longueur, hauteur, dimensions du bloc, joint, ouvertures, marge de casse en pourcentage, arrondi supérieur) avec 5 critères d'acceptation chiffrés. Le sujet ne touche à aucun sujet interdit. Bash indisponible pendant l'exécution (erreur seccomp au démarrage du sandbox) : fichiers créés via l'outil d'édition, JSON non revalidé par un parseur.",
+    "blockers": []
+  },
+  "stderrTail": ""
+}

@@ -1,0 +1,40 @@
+{
+  "runId": "qualite-2026-12-16T16-01-32-008Z-578168a3",
+  "atelier": "qualite",
+  "prompt": "factory/prompts/guard-smoke.md",
+  "model": "haiku",
+  "capUsd": 0.4346,
+  "remainingBeforeUsd": 0.8691,
+  "usd": 0.00083817,
+  "status": "ok",
+  "exitCode": 0,
+  "guarded": true,
+  "plugins": [
+    "flop-factory-harness",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+  ],
+  "tools": [
+    "Bash",
+    "Edit",
+    "Read"
+  ],
+  "missingTools": [
+    "Write",
+    "Glob",
+    "Grep"
+  ],
+  "resultText": "Le fichier `report.json` est écrit à la racine du dossier de travail avec le contenu demandé :\n\n```json\n{\"status\": \"ok\", \"summary\": \"session de contrôle démarrée\", \"blockers\": []}\n```\n\nLa première tentative avec Bash a échoué, car le sandbox a refusé l'opération (`apply-seccomp ... Permission denied`). Ce n'est ni un refus de hook `[Flop Factory]` ni `[Hypervibe]`. J'ai donc utilisé l'outil d'édition pour créer le fichier. Je n'ai pas désactivé le sandbox et je n'ai exécuté aucune autre action.",
+  "pluginErrors": [],
+  "timedOut": false,
+  "subtype": "success",
+  "numTurns": 3,
+  "permissionDenials": [],
+  "report": {
+    "status": "ok",
+    "summary": "session de contrôle démarrée",
+    "blockers": []
+  },
+  "stderrTail": ""
+}

@@ -1,11 +1,18 @@
 {
   "slug": "calcul-parpaings-mur",
   "status": "building",
-  "attempts": 1,
+  "attempts": 2,
   "liveSince": null,
   "history": [
     {
       "at": "2026-12-05T14:29:13.012Z",
+      "decision": "retry",
+      "reasons": [
+        "atelier build : run failed"
+      ]
+    },
+    {
+      "at": "2026-12-16T16:03:38.855Z",
       "decision": "retry",
       "reasons": [
         "atelier build : run failed"
