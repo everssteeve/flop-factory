@@ -16,7 +16,7 @@
   "build:dist/prompts/spec-calcul-allure-course.md": 0,
   "build:dist/prompts/build-calcul-allure-course.md": 0,
   "cerveau:factory/prompts/brain.md": 0,
-  "cerveau:dist/prompts/bench-spec-checklist-valise.md": 0,
+  "cerveau:dist/prompts/bench-spec-checklist-valise.md": 1,
   "cerveau:dist/prompts/bench-build-checklist-valise.md": 3,
   "cerveau:factory/prompts/review.md": 0,
   "build:dist/prompts/spec-roue-corvees.md": 0,
@@ -38,5 +38,5 @@
   "build:dist/prompts/spec-calcul-semences-gazon.md": 0,
   "build:dist/prompts/build-calcul-semences-gazon.md": 2,
   "build:dist/prompts/spec-calcul-parpaings-mur.md": 0,
-  "build:dist/prompts/build-calcul-parpaings-mur.md": 2
+  "build:dist/prompts/build-calcul-parpaings-mur.md": 3
 }

@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-17",
+  "entries": [
+    {
+      "runId": "qualite-2026-12-17T11-43-54-633Z-2720c656",
+      "atelier": "qualite",
+      "model": "haiku",
+      "usd": 0.000877775,
+      "status": "ok",
+      "at": "2026-12-17T11:43:54.633Z"
+    },
+    {
+      "runId": "build-2026-12-17T11-44-01-043Z-0045e781",
+      "atelier": "build",
+      "model": "sonnet",
+      "usd": 0.0702413,
+      "status": "ok",
+      "at": "2026-12-17T11:44:01.043Z"
+    },
+    {
+      "runId": "build-2026-12-17T11-44-34-243Z-13baee7d",
+      "atelier": "build",
+      "model": "sonnet",
+      "usd": 0.1002401,
+      "status": "failed",
+      "at": "2026-12-17T11:44:34.243Z"
+    },
+    {
+      "runId": "cerveau-2026-12-17T11-45-12-218Z-ed911927",
+      "atelier": "cerveau",
+      "model": "sonnet",
+      "usd": 0.0381501,
+      "status": "ok",
+      "at": "2026-12-17T11:45:12.218Z"
+    },
+    {
+      "runId": "cerveau-2026-12-17T11-45-30-429Z-afbbaef4",
+      "atelier": "cerveau",
+      "model": "haiku",
+      "usd": 0.003313965,
+      "status": "failed",
+      "at": "2026-12-17T11:45:30.429Z"
+    }
+  ]
+}

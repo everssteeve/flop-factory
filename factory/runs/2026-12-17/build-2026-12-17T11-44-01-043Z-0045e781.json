@@ -1,0 +1,40 @@
+{
+  "runId": "build-2026-12-17T11-44-01-043Z-0045e781",
+  "atelier": "build",
+  "prompt": "dist/prompts/spec-calcul-parpaings-mur.md",
+  "model": "sonnet",
+  "capUsd": 1.305,
+  "remainingBeforeUsd": 2.61,
+  "usd": 0.0702413,
+  "status": "ok",
+  "exitCode": 0,
+  "guarded": true,
+  "plugins": [
+    "flop-factory-harness",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+  ],
+  "tools": [
+    "Bash",
+    "Edit",
+    "Read"
+  ],
+  "missingTools": [
+    "Write",
+    "Glob",
+    "Grep"
+  ],
+  "resultText": "J'ai écrit `spec.json` et `report.json` dans le dossier courant (`apps/calcul-parpaings-mur/spec`), avec `\"status\": \"ok\"` dans le rapport. Le sujet n'est pas dans la liste des sujets interdits. Je n'ai lancé aucun test : les résultats attendus des critères sont calculés à la main.\n\nBash a échoué avec une erreur de bac à sable (seccomp), donc j'ai créé les fichiers avec l'outil Edit et je n'ai pas pu les relire après écriture. Je n'ai pas non plus validé le JSON avec un outil. Le rapport est dans le dossier courant parce que je n'ai pas pu confirmer si « racine du dossier de travail » désigne un autre dossier.\n\nLa spec compte 4 fonctions et 8 critères d'acceptation :\n- **Fonctions :**\n  - calcul du nombre de blocs, arrondi à l'unité supérieure ;\n  - ouvertures à retrancher ;\n  - marge de casse réglable, à 10 % par défaut ;\n  - mémorisation des dernières valeurs dans `localStorage`.\n- **Critères AC-1 à AC-4 :** calculs chiffrés, avec un mur de 5 m × 2 m et un bloc de 50 × 20 cm.\n  - Avec un joint de 1 cm et 10 % de casse, il faut 103 blocs.\n  - Avec une ouverture de 1 m², il en faut 93.\n  - Avec un joint de 0 cm, il en faut 100 sans casse et 110 avec 10 % de casse. Ce dernier cas vérifie qu'une erreur d'arrondi flottant ne donne pas 111.\n- **AC-5 à AC-8 :** suppression d'une ouverture, erreur si l'ouverture dépasse le mur, erreur si un champ obligatoire est vide ou nul, et conservation de la longueur saisie après rechargement.\n\nHors périmètre, j'ai noté le mortier, le béton et les fondations, les murs non rectangulaires, les prix, les comptes et exports, et le conseil de dimensionnement.",
+  "pluginErrors": [],
+  "timedOut": false,
+  "subtype": "success",
+  "numTurns": 5,
+  "permissionDenials": [],
+  "report": {
+    "status": "ok",
+    "summary": "spec.json écrit (8 critères d'acceptation, calculs vérifiés à la main). Bash indisponible (erreur seccomp), fichiers créés via Edit dans le dossier courant.",
+    "blockers": []
+  },
+  "stderrTail": ""
+}
