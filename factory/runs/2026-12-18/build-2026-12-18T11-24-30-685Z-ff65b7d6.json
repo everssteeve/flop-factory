@@ -1,0 +1,40 @@
+{
+  "runId": "build-2026-12-18T11-24-30-685Z-ff65b7d6",
+  "atelier": "build",
+  "prompt": "dist/prompts/spec-convertisseur-stere-bois.md",
+  "model": "haiku",
+  "capUsd": 1.305,
+  "remainingBeforeUsd": 2.61,
+  "usd": 0.00516251,
+  "status": "ok",
+  "exitCode": 0,
+  "guarded": true,
+  "plugins": [
+    "flop-factory-harness",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+  ],
+  "tools": [
+    "Bash",
+    "Edit",
+    "Read"
+  ],
+  "missingTools": [
+    "Write",
+    "Glob",
+    "Grep"
+  ],
+  "resultText": "J'ai écrit `spec.json` et `report.json` dans le dossier `spec`. Le JSON n'a pas pu être validé automatiquement, car le shell ne démarre pas (erreur seccomp du sandbox). J'ai relu le contenu à la main, mais une vérification par un parseur reste à faire.\n\n**Ce que j'ai spécifié**\n\n- **Nom :** Convertisseur stère bois, pour un outil de conversion statique.\n- **Trois fonctions :**\n  1. Convertir une quantité en stères, m³ apparents ou m³ réels, avec un coefficient de plein réglable (0,70 par défaut, de 0,5 à 0,9).\n  2. Calculer le volume apparent d'une pile à partir de la longueur des bûches, de la hauteur et de la profondeur.\n  3. Comparer deux offres au stère et indiquer la moins chère.\n- **Six critères d'acceptation** (`AC-1` à `AC-6`), tous sur le comportement et vérifiables par un test Node :\n  - AC-1 : 2 stères donnent 2,00 m³ apparents et 1,40 m³ réels.\n  - AC-2 : 1,4 m³ réels donnent 2,00 stères.\n  - AC-3 : une pile de 2,5 × 1,2 × 0,5 m donne 1,50 m³ soit 1,50 stère.\n  - AC-4 : 80 € pour 2 stères contre 150 € pour 4 stères donnent 40,00 € et 37,50 € le stère, et l'offre B est signalée comme la moins chère.\n  - AC-5 : une valeur négative ou un coefficient hors de 0,5 à 0,9 affiche « Valeur invalide » sans résultat.\n  - AC-6 : le coefficient réglé à 0,60 est restauré après rechargement depuis `localStorage`.\n- **Hors périmètre :** pouvoir calorifique, coefficient estimé automatiquement, cordes et voies, vérification juridique ou commerciale, comptes et envoi de données, recommandation d'achat.\n\n**Choix prudents à valider**\n\n- Le coefficient de plein de 0,70 est une hypothèse indicative, pas une valeur de référence vérifiée. Il est réglable par l'utilisateur.\n- Le sujet n'entre dans aucune catégorie interdite, donc j'ai bien écrit une spec et non un échec.\n- Aucun critère ne porte sur la mise en page, l'affichage mobile, la console ou les requêtes externes, conformément aux consignes.\n\n**Rapport**\n\n`report.json` a le statut `ok`, sans blocage. Il mentionne aussi l'",
+  "pluginErrors": [],
+  "timedOut": false,
+  "subtype": "success",
+  "numTurns": 5,
+  "permissionDenials": [],
+  "report": {
+    "status": "ok",
+    "summary": "Spécification de Convertisseur stère bois écrite : conversions stère / m³ apparent / m³ réel avec coefficient de plein réglable, calcul de volume de pile, comparaison de deux offres au stère, 6 critères d'acceptation testables en Node. Hypothèse retenue : coefficient de plein par défaut 0,70, réglable de 0,5 à 0,9, à valider par l'usine. Note : le shell était indisponible (erreur seccomp au démarrage), les fichiers ont été écrits avec l'outil d'édition et le JSON n'a pas pu être validé automatiquement.",
+    "blockers": []
+  },
+  "stderrTail": ""
+}

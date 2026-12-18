@@ -38,5 +38,7 @@
   "build:dist/prompts/spec-calcul-semences-gazon.md": 0,
   "build:dist/prompts/build-calcul-semences-gazon.md": 2,
   "build:dist/prompts/spec-calcul-parpaings-mur.md": 0,
-  "build:dist/prompts/build-calcul-parpaings-mur.md": 3
+  "build:dist/prompts/build-calcul-parpaings-mur.md": 3,
+  "build:dist/prompts/spec-convertisseur-stere-bois.md": 0,
+  "build:dist/prompts/build-convertisseur-stere-bois.md": 1
 }
