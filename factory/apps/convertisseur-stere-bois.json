@@ -1,7 +1,7 @@
 {
   "slug": "convertisseur-stere-bois",
   "status": "building",
-  "attempts": 1,
+  "attempts": 2,
   "liveSince": null,
   "history": [
     {
@@ -9,6 +9,13 @@
       "decision": "retry",
       "reasons": [
         "atelier build : run failed"
+      ]
+    },
+    {
+      "at": "2026-12-21T13:05:55.175Z",
+      "decision": "retry",
+      "reasons": [
+        "atelier spec : run failed"
       ]
     }
   ]
