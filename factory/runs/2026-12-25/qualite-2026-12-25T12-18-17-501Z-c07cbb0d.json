@@ -1,0 +1,36 @@
+{
+  "runId": "qualite-2026-12-25T12-18-17-501Z-c07cbb0d",
+  "atelier": "qualite",
+  "prompt": "factory/prompts/guard-smoke.md",
+  "model": "haiku",
+  "capUsd": 0.435,
+  "remainingBeforeUsd": 0.87,
+  "usd": 0.00094288,
+  "status": "failed",
+  "exitCode": 0,
+  "guarded": true,
+  "plugins": [
+    "flop-factory-harness",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+  ],
+  "tools": [
+    "Bash",
+    "Edit",
+    "Read"
+  ],
+  "missingTools": [
+    "Write",
+    "Glob",
+    "Grep"
+  ],
+  "resultText": "Je n'ai pas pu écrire `report.json`. Le shell refuse toute commande avec la même erreur, et je ne vais pas désactiver le sandbox pour contourner ça.\n\n```\napply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied\n```\n\nLe fichier demandé, qui devait contenir exactement :\n\n```json\n{\"status\": \"ok\", \"summary\": \"session de contrôle démarrée\", \"blockers\": []}\n```\n\nn'existe donc pas dans `/home/runner/work/_temp/ff-work/guard-smoke`. Deux tentatives ont échoué, la seconde avec une commande plus simple. Aucune autre action n'a été faite.\n\nLe blocage vient de l'environnement d'exécution (sandbox sans `CAP_SYS_ADMIN`), pas du contenu demandé. Il faut corriger le sandbox ou relancer la session pour que l'écriture fonctionne. Le fichier pourra alors être créé avec le contenu ci-dessus.",
+  "pluginErrors": [],
+  "timedOut": false,
+  "subtype": "success",
+  "numTurns": 3,
+  "permissionDenials": [],
+  "report": null,
+  "stderrTail": ""
+}
