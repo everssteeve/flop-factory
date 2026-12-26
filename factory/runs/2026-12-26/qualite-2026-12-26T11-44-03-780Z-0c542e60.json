@@ -1,0 +1,36 @@
+{
+  "runId": "qualite-2026-12-26T11-44-03-780Z-0c542e60",
+  "atelier": "qualite",
+  "prompt": "factory/prompts/guard-smoke.md",
+  "model": "haiku",
+  "capUsd": 0.435,
+  "remainingBeforeUsd": 0.87,
+  "usd": 0.000992195,
+  "status": "failed",
+  "exitCode": 0,
+  "guarded": true,
+  "plugins": [
+    "flop-factory-harness",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+  ],
+  "tools": [
+    "Bash",
+    "Edit",
+    "Read"
+  ],
+  "missingTools": [
+    "Write",
+    "Glob",
+    "Grep"
+  ],
+  "resultText": "Je n'ai pas pu écrire `report.json`. Le shell refuse chaque commande avant son exécution, avec l'erreur `apply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied`. J'ai essayé deux fois, sans succès.\n\nJe n'ai pas désactivé le sandbox (`dangerouslyDisableSandbox`) pour contourner ce blocage : il relève de l'environnement d'exécution, et le contourner sortirait du cadre prévu. Je n'ai pas non plus d'autre outil capable de créer un fichier (`Edit` ne modifie que des fichiers existants).\n\nContenu attendu, à écrire tel quel dans `/home/runner/work/_temp/ff-work/guard-smoke/report.json` :\n\n```json\n{\"status\": \"ok\", \"summary\": \"session de contrôle démarrée\", \"blockers\": []}\n```\n\nLe statut `ok` ci-dessus est celui demandé, mais il ne correspond pas à l'état réel : le fichier n'existe pas. Un statut `failed` avec le blocage ci-dessus serait plus honnête. Il faudrait, pour un run fiable, un sandbox qui autorise l'écriture dans le dossier de travail, ou que le workflow écrive le fichier lui-même.",
+  "pluginErrors": [],
+  "timedOut": false,
+  "subtype": "success",
+  "numTurns": 3,
+  "permissionDenials": [],
+  "report": null,
+  "stderrTail": ""
+}
