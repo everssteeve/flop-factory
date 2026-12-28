@@ -1,0 +1,40 @@
+{
+  "runId": "build-2026-12-28T14-25-30-433Z-87e1d74a",
+  "atelier": "build",
+  "prompt": "dist/prompts/spec-convertisseur-stere-bois.md",
+  "model": "sonnet",
+  "capUsd": 1.305,
+  "remainingBeforeUsd": 2.61,
+  "usd": 0.0672374,
+  "status": "ok",
+  "exitCode": 0,
+  "guarded": true,
+  "plugins": [
+    "flop-factory-harness",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+  ],
+  "tools": [
+    "Bash",
+    "Edit",
+    "Read"
+  ],
+  "missingTools": [
+    "Write",
+    "Glob",
+    "Grep"
+  ],
+  "resultText": "J'ai écrit `spec.json` et `report.json` (statut `ok`) dans le dossier courant. Je n'ai relu ni l'un ni l'autre après écriture et je n'ai lancé aucun test. Bash a échoué avec une erreur de sandbox (`apply-seccomp`), donc j'ai créé les deux fichiers avec l'outil Edit.\n\n`report.json` est à la racine du dossier courant (`spec/`), pas à la racine du dossier de travail. Si le workflow le cherche plus haut, il faudra le déplacer.\n\nLa spec contient 4 fonctions : la conversion entre stères, m³ apparents et m³ réels, la comparaison de deux offres, la vérification de livraison et le tableau des coefficients. Elle compte 7 critères d'acceptation, `AC-1` à `AC-7`, chacun vérifiable par un test Node.\n\nJ'ai fixé moi-même les coefficients de m³ réel par m³ apparent, car l'idée n'en donnait pas. Ce sont des valeurs moyennes approximatives, que la page doit présenter comme telles :\n\n| Longueur des bûches | Coefficient |\n|---|---|\n| 100 cm | 0,70 |\n| 50 cm | 0,65 |\n| 33 cm | 0,62 |\n| 25 cm | 0,60 |\n\nCes valeurs figurent dans les critères `AC-1` à `AC-4` et `AC-7`. Si tu les changes, ces critères sont à recalculer.\n\nLe sujet ne relève d'aucun sujet interdit.",
+  "pluginErrors": [],
+  "timedOut": false,
+  "subtype": "success",
+  "numTurns": 5,
+  "permissionDenials": [],
+  "report": {
+    "status": "ok",
+    "summary": "spec.json écrit : 4 fonctions, 7 critères. Coefficients choisis (0,70/0,65/0,62/0,60), présentés comme approximatifs. Bash indisponible (erreur sandbox), fichiers écrits via Edit.",
+    "blockers": []
+  },
+  "stderrTail": ""
+}

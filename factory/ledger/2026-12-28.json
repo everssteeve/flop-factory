@@ -1,0 +1,29 @@
+{
+  "day": "2026-12-28",
+  "entries": [
+    {
+      "runId": "qualite-2026-12-28T14-25-23-255Z-bda78eb4",
+      "atelier": "qualite",
+      "model": "haiku",
+      "usd": 0.00093344,
+      "status": "ok",
+      "at": "2026-12-28T14:25:23.255Z"
+    },
+    {
+      "runId": "build-2026-12-28T14-25-30-433Z-87e1d74a",
+      "atelier": "build",
+      "model": "sonnet",
+      "usd": 0.0672374,
+      "status": "ok",
+      "at": "2026-12-28T14:25:30.433Z"
+    },
+    {
+      "runId": "build-2026-12-28T14-26-01-087Z-545470a2",
+      "atelier": "build",
+      "model": "sonnet",
+      "usd": 0.0329661,
+      "status": "failed",
+      "at": "2026-12-28T14:26:01.087Z"
+    }
+  ]
+}
