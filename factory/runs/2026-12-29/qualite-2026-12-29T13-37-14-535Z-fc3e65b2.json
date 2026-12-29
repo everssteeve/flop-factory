@@ -1,0 +1,36 @@
+{
+  "runId": "qualite-2026-12-29T13-37-14-535Z-fc3e65b2",
+  "atelier": "qualite",
+  "prompt": "factory/prompts/guard-smoke.md",
+  "model": "haiku",
+  "capUsd": 0.435,
+  "remainingBeforeUsd": 0.87,
+  "usd": 0.000943965,
+  "status": "failed",
+  "exitCode": 0,
+  "guarded": true,
+  "plugins": [
+    "flop-factory-harness",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+  ],
+  "tools": [
+    "Bash",
+    "Edit",
+    "Read"
+  ],
+  "missingTools": [
+    "Write",
+    "Glob",
+    "Grep"
+  ],
+  "resultText": "Je n'écris pas `report.json`. Les deux tentatives ont échoué avec la même erreur du sandbox (`apply-seccomp: ... Permission denied`), avant même l'exécution de la commande. Je ne contourne pas le sandbox avec `dangerouslyDisableSandbox`.\n\nLe fichier attendu est donc absent. Voici son contenu prévu, à créer une fois l'environnement réparé :\n\n```json\n{\"status\": \"ok\", \"summary\": \"session de contrôle démarrée\", \"blockers\": []}\n```\n\nLe blocage est l'environnement d'exécution (sandbox seccomp / userns imbriqué), pas le contenu. Une relance dans un environnement où l'écriture est permise suffira. Je n'ai exécuté aucune autre action.",
+  "pluginErrors": [],
+  "timedOut": false,
+  "subtype": "success",
+  "numTurns": 3,
+  "permissionDenials": [],
+  "report": null,
+  "stderrTail": ""
+}
