@@ -1,0 +1,15 @@
+{
+  "slug": "volume-piscine-hors-sol",
+  "status": "building",
+  "attempts": 1,
+  "liveSince": null,
+  "history": [
+    {
+      "at": "2026-12-30T12:57:33.858Z",
+      "decision": "retry",
+      "reasons": [
+        "atelier build : run failed"
+      ]
+    }
+  ]
+}

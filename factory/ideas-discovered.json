@@ -69,6 +69,16 @@
       "slug": "volume-piscine-hors-sol",
       "idea": "Calculer le volume d'eau d'une piscine ronde, ovale ou rectangulaire en m³ et en litres à partir de la hauteur d'eau réelle, pour prévoir le remplissage et la quantité d'eau à traiter.",
       "evidence": "Les guides de piscine expliquent que la hauteur d'eau réelle est souvent inférieure à la hauteur de la paroi, et que la formule change selon la forme du bassin (ronde, ovale, rectangulaire)."
+    },
+    {
+      "slug": "calcul-beton-dalle",
+      "idea": "Calculer le volume de béton pour une dalle, des plots ou une semelle de fondation : dimensions, épaisseur, nombre de plots, marge de 5 à 10 %, puis nombre de sacs ou de m³ à commander. Pour les bricoleurs qui préparent un petit chantier.",
+      "evidence": "Des guides de construction donnent les formules dalle, plot et fondation filante, et recommandent une marge de 5 à 10 % pour les pertes."
+    },
+    {
+      "slug": "calcul-sucre-confiture",
+      "idea": "Calculer la quantité de sucre pour une confiture ou une gelée maison à partir du poids de fruits ou du volume de jus, avec le taux de sucre choisi (allégé, classique ou selon le sucre gélifiant). Pour les cuisiniers amateurs qui font leurs conserves.",
+      "evidence": "Les recettes et blogs de cuisine donnent des proportions variables selon le fruit (environ 900 g de sucre pour 1 kg d'abricots, 500 à 600 g en version allégée), sans règle unique."
     }
   ]
 }

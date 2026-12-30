@@ -1,5 +1,5 @@
 {
-  "qualite:factory/prompts/guard-smoke.md": 1,
+  "qualite:factory/prompts/guard-smoke.md": 0,
   "build:factory/prompts/socle-hello.md": 0,
   "build:dist/prompts/spec-convertisseur-cuisine.md": 0,
   "build:dist/prompts/build-convertisseur-cuisine.md": 0,
@@ -40,5 +40,7 @@
   "build:dist/prompts/spec-calcul-parpaings-mur.md": 0,
   "build:dist/prompts/build-calcul-parpaings-mur.md": 3,
   "build:dist/prompts/spec-convertisseur-stere-bois.md": 0,
-  "build:dist/prompts/build-convertisseur-stere-bois.md": 2
+  "build:dist/prompts/build-convertisseur-stere-bois.md": 2,
+  "build:dist/prompts/spec-volume-piscine-hors-sol.md": 0,
+  "build:dist/prompts/build-volume-piscine-hors-sol.md": 1
 }
