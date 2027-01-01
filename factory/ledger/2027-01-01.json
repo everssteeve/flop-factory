@@ -1,0 +1,13 @@
+{
+  "day": "2027-01-01",
+  "entries": [
+    {
+      "runId": "qualite-2027-01-01T13-43-42-828Z-a382591c",
+      "atelier": "qualite",
+      "model": "haiku",
+      "usd": 0.0008950900000000001,
+      "status": "failed",
+      "at": "2027-01-01T13:43:42.828Z"
+    }
+  ]
+}
